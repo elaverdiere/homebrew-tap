@@ -1,6 +1,6 @@
 cask "pacezy" do
-  version "0.219"
-  sha256 "6069fd8091a744d7de4fd4dac056a0f83480a5574562ce565f60ced0448d4b63"
+  version "0.274"
+  sha256 "d2bc944b9479f16d816c74ba9340069cb4f84226264308a9b6ab76ec14e245ca"
 
   url "https://github.com/elaverdiere/claude-usage-monitoring/releases/download/#{version}/UsageBar-#{version}.dmg"
   name "Pacezy"
