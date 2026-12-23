@@ -1,6 +1,6 @@
 cask "pacezy" do
-  version "0.466"
-  sha256 "144221160fbfcf5fa9247a398a5828dced33f2cd05a575fb870ebb6c22c3dd8c"
+  version "0.507"
+  sha256 "a2de2e3dbe4cd972e2947145ce9a7f69afca60a35686740fd591badb56ff95e0"
 
   url "https://github.com/elaverdiere/pacezy/releases/download/#{version}/Pacezy-#{version}.dmg"
   name "Pacezy"
