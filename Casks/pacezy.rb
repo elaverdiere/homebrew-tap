@@ -1,6 +1,6 @@
 cask "pacezy" do
-  version "0.507"
-  sha256 "a2de2e3dbe4cd972e2947145ce9a7f69afca60a35686740fd591badb56ff95e0"
+  version "0.591"
+  sha256 "9cb5dc823328ed13153eb8fb184adec32571bdda7ffa5782985f1aa43a696a9d"
 
   url "https://github.com/elaverdiere/pacezy/releases/download/#{version}/Pacezy-#{version}.dmg"
   name "Pacezy"
@@ -11,4 +11,5 @@ cask "pacezy" do
   depends_on macos: :sonoma
 
   app "Pacezy.app"
+  binary "#{appdir}/Pacezy.app/Contents/MacOS/Pacezy", target: "pacezy"
 end
