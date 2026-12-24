@@ -7,6 +7,8 @@ cask "pacezy" do
   desc "Claude subscription usage and pace in the menu bar"
   homepage "https://pacezy.net/"
 
+  disable! date: "2026-12-24", because: "is paused until its next version"
+
   auto_updates true
   depends_on macos: :sonoma
 
